@@ -1,19 +1,2 @@
-# 🎈 Blank app template
-
-A simple Streamlit app template for you to modify!
-
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
-
-### How to run it on your own machine
-
-1. Install the requirements
-
-   ```
-   $ pip install -r requirements.txt
-   ```
-
-2. Run the app
-
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+# Harmony-Ai-Management-Assistant
+"💡 All-in-one Management Assistant, designed under patent theory for Quantified multiple in-depth solution, All-in-one AI notebook with your personal tweaks, Plan starting with very less amounts 🎯\n"         "📞 Contact now on WhatsApp: 8383995759 for free demo SAVE lakhs in paid project planning, strategy, and problem consulting" refer-save more
